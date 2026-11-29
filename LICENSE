@@ -1,0 +1,52 @@
+LICENSE NOTICE
+==============
+
+This repository is a modified copy of third-party research code.
+
+1. Original code
+
+   UPS-GCNet, "What is Learned in Deep Uncalibrated Photometric Stereo?" (ECCV 2020)
+   by Guanying Chen, Michael Waechter, Boxin Shi, Kwan-Yee K. Wong and
+   Yasuyuki Matsushita: https://github.com/guanyingc/UPS-GCNet
+   Parts of that code are based on pytorch-CycleGAN-and-pix2pix
+   (https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix, BSD license).
+
+   The original authors did not publish a license for this code. All rights
+   to the original code remain with its authors. Nothing in this repository
+   grants you any additional rights to it. If you want to reuse the original
+   code, please refer to (and contact) the original authors, and cite their
+   paper.
+
+2. My modifications
+
+   The Dockerfile, the GitHub Actions workflow, the rye/uv project files
+   (pyproject.toml, .python-version, requirements*.lock), the run_*.sh
+   scripts, and code formatting / small changes made in February 2025.
+
+   To the extent that these modifications are my own work, they are released
+   under the MIT License below. This does not change the status of the
+   original code described in section 1.
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2025 YouSiki
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
