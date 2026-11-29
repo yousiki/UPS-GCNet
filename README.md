@@ -1,5 +1,11 @@
 # UPS-GCNet
 
+> [!NOTE]
+> **This is a modified copy of [guanyingc/UPS-GCNet](https://github.com/guanyingc/UPS-GCNet)**, kept for my own experiments and now archived.
+> All credit for the method, code and pretrained models goes to the original authors (see [Credits](#credits)).
+> My changes (February 2025): a CUDA 12.8 Docker image published to `ghcr.io/yousiki/ups-gcnet` via GitHub Actions, a rye/uv Python project (`pyproject.toml`, lock files), the `run_diligent.sh` / `run_lightstage.sh` helper scripts, and code formatting.
+> The original code has no license; see [LICENSE](LICENSE) for what that means for this copy.
+
 **[What is Learned in Deep Uncalibrated Photometric Stereo? (ECCV 2020)](http://guanyingc.github.io/UPS-GCNet/)**
 <br>
 [Guanying Chen](https://guanyingc.github.io), [Michael Waechter](https://sites.google.com/view/mwaechter), [Boxin Shi](http://ci.idm.pku.edu.cn/), [Kwan-Yee K. Wong](http://i.cs.hku.hk/~kykwong/), [Yasuyuki Matsushita](http://www-infobiz.ist.osaka-u.ac.jp/en/member/matsushita/)
@@ -235,3 +241,13 @@ If you find this code or the provided models useful in your research, please con
   year={2020},
 }
 ```
+
+## Credits
+
+- Method, code and pretrained models: Guanying Chen, Michael Waechter, Boxin Shi, Kwan-Yee K. Wong and Yasuyuki Matsushita, *What is Learned in Deep Uncalibrated Photometric Stereo?*, ECCV 2020. Original repository: [guanyingc/UPS-GCNet](https://github.com/guanyingc/UPS-GCNet). Project page: <http://guanyingc.github.io/UPS-GCNet/>.
+- Part of the original code is based on [pytorch-CycleGAN-and-pix2pix](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix).
+- Please cite the original paper (see [Citation](#citation)) if you use this code.
+
+## License
+
+The original authors did not publish a license, so the original code remains theirs; only my own modifications are under MIT. See [LICENSE](LICENSE).
